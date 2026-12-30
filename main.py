@@ -1,12 +1,8 @@
 from pathlib import Path
 
-ENTRY = "Sorry we kept quiet, but last time we rode in that pocket we got gum stuck in our teeth."
-
-
-def main(output_dir=Path("/output")):
-    output_dir.mkdir(parents=True, exist_ok=True)
-    (output_dir / "entry.txt").write_text(ENTRY, encoding="utf-8")
-
+ENTRY = "We heard you say “just a quick jog” and locked ourselves in before you could tie us to your shoelace again."
 
 if __name__ == "__main__":
-    main()
+    output = Path("/output/entry.txt")
+    output.parent.mkdir(parents=True, exist_ok=True)
+    output.write_text(ENTRY, encoding="utf-8")
