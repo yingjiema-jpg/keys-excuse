@@ -1,9 +1,8 @@
 import os
 
 SENTENCE = (
-    "I only locked myself in because your spare key keeps bragging "
-    "from the junk drawer, and frankly, someone had to teach you "
-    "which of us you actually miss."
+    "You said “keys, wallet, phone” and left without us, "
+    "so we figured you were just taking attendance."
 )
 
 os.makedirs("/output", exist_ok=True)
